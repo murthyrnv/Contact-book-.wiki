@@ -14,3 +14,8 @@ Setup:
 * Install and setup a MySQL server and update DB_HOST,DB_ROOT_USER and DB_ROOT_PW values in config.py.
 * Import the provided contacts.sql database into the mysql server.
 * Hit <flask url>/getMetaDatato get all the available REST APIs information.
+
+Scope of improvement:
+* Authenticate against an LDAP or a better AD instead of a Database, which also enables using a Flask extension like Flask jwt to provide better security instead of exposing password.
+* Higher level ad better way of variable validations throughout.
+* Improve pagination and Search to handle cases with potential to get unwanted or unexpected data.
